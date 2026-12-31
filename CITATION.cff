@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the software version you used and the accompanying study."
+type: software
+title: "Adaptive Mapper for cities: analysis and reproduction code"
+authors:
+  - family-names: Hu
+    given-names: Yiyang
+  - family-names: He
+    given-names: Yunan
+  - family-names: Liu
+    given-names: Jian
+keywords:
+  - topological data analysis
+  - Mapper
+  - urban benchmarking
+  - socioeconomic profiles
+abstract: >-
+  Python code for Mapping Transitions Between Urban Socioeconomic Profiles
+  in China with Adaptive Mapper. Includes a synthetic example, graph and
+  homology calculations, peer comparisons, permutation tests and figure scripts.

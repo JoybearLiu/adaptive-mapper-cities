@@ -1,0 +1,29 @@
+# Local study material and generated outputs
+/input/
+/tables/
+/sensitivity/inputs.npz
+/sensitivity/tables/
+/figures/plot_data.json
+/figures/*.png
+*.pdf
+*.zip
+*.xlsx
+*.xls
+*.geojson
+*.npz
+*.csv
+!docs/supplementary_sources.csv
+# Python, tooling and local configuration
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.env*
+*.log
+.pytest_cache/
+.coverage
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
